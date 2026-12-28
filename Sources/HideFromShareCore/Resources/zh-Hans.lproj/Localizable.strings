@@ -1,0 +1,126 @@
+/* App menu */
+"openApp" = "打开 %@";
+"hideApp" = "隐藏 %@";
+"quitApp" = "退出 %@";
+"hideOthers" = "隐藏其他";
+"showAll" = "显示全部";
+"file" = "文件";
+"closeWindow" = "关闭窗口";
+"edit" = "编辑";
+"undo" = "撤销";
+"cut" = "剪切";
+"copy" = "复制";
+"paste" = "粘贴";
+"selectAll" = "全选";
+"view" = "显示";
+"fullScreen" = "进入全屏幕";
+"window" = "窗口";
+"minimize" = "最小化";
+"zoom" = "缩放";
+"bringToFront" = "前置全部窗口";
+
+/* Menu bar status */
+"statusIdle" = "右键点按可打开退出菜单";
+"statusPermission" = "需要屏幕录制权限";
+"statusPreparing" = "正在准备共享画面";
+"statusReady" = "正在输出 · 右键点按可遮挡全部内容";
+"statusBlackout" = "输出已黑屏";
+"statusError" = "输出已中断";
+
+/* App selection */
+"search" = "搜索应用";
+"searchThisMac" = "搜索此 Mac 上的应用";
+"searchAll" = "搜索全部应用";
+"clearSearch" = "清除搜索内容";
+"loadingApps" = "正在载入应用…";
+"help" = "使用说明";
+"appsToHide" = "要隐藏的应用";
+"done" = "完成";
+"appList" = "应用列表";
+"running" = "运行中";
+"all" = "全部";
+"noRunningApps" = "没有正在运行的应用";
+"noInstalledApps" = "未找到已安装的应用";
+"noResults" = "无搜索结果";
+"chooseApp" = "选取应用…";
+"hidden" = "已隐藏";
+"visible" = "显示";
+
+/* Options */
+"options" = "更多选项";
+"addApp" = "添加应用…";
+"addToHidden" = "添加到隐藏列表";
+"redaction" = "遮挡方式";
+"black" = "用黑色遮挡";
+"frost" = "暗化并模糊背景";
+"omit" = "隐藏窗口";
+"showCursor" = "显示指针";
+"source" = "源显示器";
+"language" = "语言";
+"system" = "跟随系统";
+
+/* Sharing status */
+"mirroring" = "请关闭镜像并使用扩展显示器。";
+"idle" = "选择应用，然后指定要在哪些屏幕上隐藏。";
+"selectedOne" = "在共享窗口和 HDMI 上隐藏 1 个应用。";
+"selectedMany" = "在共享窗口和 HDMI 上隐藏 %@ 个应用。";
+"permission" = "允许录制屏幕后，请重新打开 %@。";
+"preparing" = "正在准备共享画面…";
+"shareOnly" = "在会议应用中仅共享“%@”。";
+"presenting" = "正在 %@ 上显示遮挡后的画面。";
+"blocked" = "所有输出画面已变黑。";
+
+/* Actions and output */
+"displaySettings" = "打开显示器设置";
+"recordingSettings" = "打开屏幕录制设置";
+"back" = "返回";
+"checkAccess" = "重新检查权限";
+"hideAll" = "全部遮挡";
+"resume" = "恢复显示";
+"retry" = "重试";
+"showWindow" = "显示共享窗口";
+"openWindow" = "打开共享窗口";
+"showExternal" = "在外接显示器上显示";
+"destination" = "输出位置";
+"shareWindow" = "共享窗口";
+"shareTitle" = "%@ 共享窗口";
+"sharedView" = "共享画面";
+"external" = "外接显示器";
+"stop" = "停止输出";
+
+/* Capture errors */
+"checkTarget" = "请检查输出显示器并重试。";
+"noDisplay" = "源显示器已关闭或断开连接。";
+"noPublicApps" = "没有可显示的应用。请打开其他应用并重试。";
+"captureFailed" = "无法获取画面。请检查屏幕录制权限。";
+"timeout" = "无法获取画面。请重试。";
+"interrupted" = "屏幕录制已中断，输出已黑屏。";
+
+/* Help */
+"meetings" = "视频会议";
+"meetingHelp" = "选择要隐藏的应用，点按“打开共享窗口”。在会议应用中仅共享“%@”。共享整个屏幕会显示原始画面。";
+"projectors" = "HDMI 和投影仪";
+"projectorHelp" = "请关闭镜像并扩展桌面。在“输出位置”中选择外接显示器，然后点按“在外接显示器上显示”。";
+"blackoutHelp" = "点按“全部遮挡”或右键点按菜单栏图标，所有输出画面都会变黑。更改隐藏范围或取消选择已隐藏的应用也会暂停输出。确认设置后点按“恢复显示”。";
+"limits" = "保护范围";
+"limitsHelp" = "粘贴到其他应用的内容、单个浏览器标签页和音频不受保护。演示前请检查共享窗口。";
+
+/* Sharing */
+"sharing" = "共享设置";
+"allSelections" = "应用于已选和之后选择的应用";
+"hideOn" = "隐藏范围";
+"both" = "两者";
+"screenOnly" = "仅屏幕共享";
+"hdmiOnly" = "仅 HDMI";
+"screenShort" = "仅屏幕共享";
+"bothTarget" = "共享窗口 + %@";
+"startBoth" = "同时输出";
+"bothReady" = "HDMI 输出中。请在会议中仅共享“%@”。";
+"screenSummary" = "仅在共享窗口中隐藏，HDMI 中可见。";
+"hdmiSummary" = "仅在 HDMI 中隐藏，共享窗口中可见。";
+"mixedSummary" = "仅在每个应用旁指定的输出中隐藏。";
+"connectExternal" = "请连接扩展显示器以使用 HDMI 输出。";
+"chooseDisplay" = "选择外接显示器";
+"selectExternal" = "请在输出位置中选取外接显示器。";
+"scopeBlocked" = "输出已黑屏。请为每个输出选择要隐藏的应用，或停止输出。";
+"shareHelp" = "在所选应用旁选择“两者”“仅屏幕共享”或“仅 HDMI”。“共享设置”会应用于全部选择。HDMI 包括扩展显示器。要同时输出，请选择“共享窗口 + 显示器名称”。";

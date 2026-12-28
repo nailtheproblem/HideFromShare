@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+.DS_Store
+dist/
+
+# Machine-specific notes and private test logs
+/docs/SharingSafety-*.md

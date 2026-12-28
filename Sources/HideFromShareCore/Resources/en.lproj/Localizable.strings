@@ -1,0 +1,126 @@
+/* App menu */
+"openApp" = "Open %@";
+"hideApp" = "Hide %@";
+"quitApp" = "Quit %@";
+"hideOthers" = "Hide Others";
+"showAll" = "Show All";
+"file" = "File";
+"closeWindow" = "Close Window";
+"edit" = "Edit";
+"undo" = "Undo";
+"cut" = "Cut";
+"copy" = "Copy";
+"paste" = "Paste";
+"selectAll" = "Select All";
+"view" = "View";
+"fullScreen" = "Enter Full Screen";
+"window" = "Window";
+"minimize" = "Minimize";
+"zoom" = "Zoom";
+"bringToFront" = "Bring All to Front";
+
+/* Menu bar status */
+"statusIdle" = "Right-click for the quit menu";
+"statusPermission" = "Screen Recording permission required";
+"statusPreparing" = "Preparing shared view";
+"statusReady" = "Output active · Right-click to hide everything";
+"statusBlackout" = "Output blacked out";
+"statusError" = "Output interrupted";
+
+/* App selection */
+"search" = "Search apps";
+"searchThisMac" = "Search apps on this Mac";
+"searchAll" = "Search all apps";
+"clearSearch" = "Clear search";
+"loadingApps" = "Loading apps…";
+"help" = "How to Use";
+"appsToHide" = "Apps to Hide";
+"done" = "Done";
+"appList" = "App list";
+"running" = "Running";
+"all" = "All";
+"noRunningApps" = "No apps running";
+"noInstalledApps" = "No installed apps found";
+"noResults" = "No results";
+"chooseApp" = "Choose App…";
+"hidden" = "Hidden";
+"visible" = "Visible";
+
+/* Options */
+"options" = "More options";
+"addApp" = "Add App…";
+"addToHidden" = "Add to Hidden Apps";
+"redaction" = "Mask Style";
+"black" = "Black Out Windows";
+"frost" = "Blur Background";
+"omit" = "Hide Windows";
+"showCursor" = "Show Pointer";
+"source" = "Source Display";
+"language" = "Language";
+"system" = "System Default";
+
+/* Sharing status */
+"mirroring" = "Turn off mirroring and extend the display.";
+"idle" = "Select apps, then choose where to hide them.";
+"selectedOne" = "1 app set to hide in the share window and on HDMI.";
+"selectedMany" = "%@ apps set to hide in the share window and on HDMI.";
+"permission" = "Allow Screen Recording, then reopen %@.";
+"preparing" = "Preparing the shared view…";
+"shareOnly" = "Share only “%@” in the meeting app.";
+"presenting" = "Showing the filtered view on %@.";
+"blocked" = "All active outputs are black.";
+
+/* Actions and output */
+"displaySettings" = "Open Display Settings";
+"recordingSettings" = "Open Screen Recording Settings";
+"back" = "Back";
+"checkAccess" = "Check Permission Again";
+"hideAll" = "Hide Everything";
+"resume" = "Resume";
+"retry" = "Try Again";
+"showWindow" = "Show Share Window";
+"openWindow" = "Open Share Window";
+"showExternal" = "Show on External Display";
+"destination" = "Output";
+"shareWindow" = "Share Window";
+"shareTitle" = "%@ — Share Window";
+"sharedView" = "Shared view";
+"external" = "External Display";
+"stop" = "Stop Output";
+
+/* Capture errors */
+"checkTarget" = "Check the output display and try again.";
+"noDisplay" = "The source display is off or disconnected.";
+"noPublicApps" = "No apps to show. Open another app and try again.";
+"captureFailed" = "Capture failed. Check Screen Recording access.";
+"timeout" = "The screen could not be captured. Try again.";
+"interrupted" = "Capture stopped. The output is black.";
+
+/* Help */
+"meetings" = "Video meetings";
+"meetingHelp" = "Choose apps to hide and click Open Share Window. In the meeting app, share only “%@”. Sharing the whole display shows the original screen.";
+"projectors" = "HDMI and projectors";
+"projectorHelp" = "Turn off mirroring and extend the desktop. Choose the external display under Output, then click Show on External Display.";
+"blackoutHelp" = "Click Hide Everything or right-click the menu bar icon to turn all outputs black. Changing where apps are hidden or deselecting a hidden app also pauses output. Check the selection before clicking Resume.";
+"limits" = "Privacy limits";
+"limitsHelp" = "Content copied to other apps, individual browser tabs and audio are outside the filter. Check the share window before presenting.";
+
+/* Sharing */
+"sharing" = "Sharing";
+"allSelections" = "Apply to selected and new apps";
+"hideOn" = "Hide on";
+"both" = "Both";
+"screenOnly" = "Screen sharing only";
+"hdmiOnly" = "HDMI only";
+"screenShort" = "Share window";
+"bothTarget" = "Share Window + %@";
+"startBoth" = "Start Both Outputs";
+"bothReady" = "HDMI is active. Share only “%@” online.";
+"screenSummary" = "Hidden only in the share window. Visible on HDMI.";
+"hdmiSummary" = "Hidden only on HDMI. Visible in the share window.";
+"mixedSummary" = "Apps are hidden on the outputs shown next to them.";
+"connectExternal" = "Connect an extended display for HDMI output.";
+"chooseDisplay" = "Choose a display";
+"selectExternal" = "Choose the external display under Output.";
+"scopeBlocked" = "Output is black. Assign apps to each output or stop.";
+"shareHelp" = "Choose Both, Screen sharing only or HDMI only beside each selected app. Sharing in the options menu changes all selections. HDMI includes extended displays. To use both outputs, choose Share Window + a display under Output.";

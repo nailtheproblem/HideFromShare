@@ -1,0 +1,126 @@
+/* App menu */
+"openApp" = "%@ 열기";
+"hideApp" = "%@ 가리기";
+"quitApp" = "%@ 종료";
+"hideOthers" = "기타 가리기";
+"showAll" = "모두 보기";
+"file" = "파일";
+"closeWindow" = "창 닫기";
+"edit" = "편집";
+"undo" = "실행 취소";
+"cut" = "잘라내기";
+"copy" = "복사";
+"paste" = "붙여넣기";
+"selectAll" = "전체 선택";
+"view" = "보기";
+"fullScreen" = "전체 화면 시작";
+"window" = "윈도우";
+"minimize" = "최소화";
+"zoom" = "확대/축소";
+"bringToFront" = "모두 앞으로 가져오기";
+
+/* Menu bar status */
+"statusIdle" = "우클릭으로 종료 메뉴 열기";
+"statusPermission" = "화면 기록 권한 필요";
+"statusPreparing" = "화면 준비 중";
+"statusReady" = "보호 화면 열림 · 우클릭으로 전체 가리기";
+"statusBlackout" = "전체 가림 중";
+"statusError" = "출력 중단";
+
+/* App selection */
+"search" = "앱 검색";
+"searchThisMac" = "이 Mac에서 앱 검색";
+"searchAll" = "전체 앱 검색";
+"clearSearch" = "검색어 지우기";
+"loadingApps" = "앱 목록 불러오는 중";
+"help" = "사용 방법";
+"appsToHide" = "가릴 앱";
+"done" = "완료";
+"appList" = "앱 목록";
+"running" = "실행 중";
+"all" = "전체";
+"noRunningApps" = "실행 중인 앱 없음";
+"noInstalledApps" = "설치된 앱 없음";
+"noResults" = "검색 결과 없음";
+"chooseApp" = "앱 직접 선택…";
+"hidden" = "가림";
+"visible" = "표시";
+
+/* Options */
+"options" = "추가 옵션";
+"addApp" = "앱 추가…";
+"addToHidden" = "가릴 앱 추가";
+"redaction" = "가리는 방식";
+"black" = "검게 가리기";
+"frost" = "어둡게 흐리기";
+"omit" = "창 숨기기";
+"showCursor" = "포인터 표시";
+"source" = "원본 화면";
+"language" = "언어";
+"system" = "시스템 설정 따르기";
+
+/* Sharing status */
+"mirroring" = "미러링을 끄고 확장 화면을 사용하세요.";
+"idle" = "앱을 선택한 뒤 가릴 화면을 지정하세요.";
+"selectedOne" = "공유 창과 HDMI에서 가릴 앱 1개를 선택했습니다.";
+"selectedMany" = "공유 창과 HDMI에서 가릴 앱 %@개를 선택했습니다.";
+"permission" = "화면 기록 허용 후 %@를 다시 여세요.";
+"preparing" = "공유 화면을 준비하고 있습니다.";
+"shareOnly" = "회의 앱에서 ‘%@’만 공유하세요.";
+"presenting" = "가린 화면을 %@에 표시 중입니다.";
+"blocked" = "모든 출력이 검게 가려져 있습니다.";
+
+/* Actions and output */
+"displaySettings" = "디스플레이 설정 열기";
+"recordingSettings" = "화면 기록 설정 열기";
+"back" = "뒤로";
+"checkAccess" = "권한 다시 확인";
+"hideAll" = "전체 가리기";
+"resume" = "다시 표시";
+"retry" = "다시 시도";
+"showWindow" = "공유 창 보기";
+"openWindow" = "공유 창 열기";
+"showExternal" = "외부 화면에 표시";
+"destination" = "출력 위치";
+"shareWindow" = "공유 창";
+"shareTitle" = "%@ 공유창";
+"sharedView" = "공유 화면";
+"external" = "외부 화면";
+"stop" = "출력 종료";
+
+/* Capture errors */
+"checkTarget" = "출력 화면을 확인한 뒤 다시 시도하세요.";
+"noDisplay" = "원본 화면이 꺼져 있거나 연결이 끊겼습니다.";
+"noPublicApps" = "표시할 앱이 없습니다. 다른 앱을 연 뒤 다시 시도하세요.";
+"captureFailed" = "화면을 불러오지 못했습니다. 화면 기록 권한을 확인하세요.";
+"timeout" = "화면을 불러오지 못했습니다. 다시 시도하세요.";
+"interrupted" = "화면 기록이 중단되어 출력을 가렸습니다.";
+
+/* Help */
+"meetings" = "화상 회의";
+"meetingHelp" = "가릴 앱을 고르고 ‘공유 창 열기’를 누르세요. 회의 앱에서 ‘%@’ 하나만 공유하세요. 전체 화면을 공유하면 원본이 보입니다.";
+"projectors" = "HDMI · 프로젝터";
+"projectorHelp" = "미러링을 끄고 화면을 확장하세요. 출력 위치에서 외부 화면을 선택한 뒤 ‘외부 화면에 표시’를 누르세요.";
+"blackoutHelp" = "‘전체 가리기’를 누르거나 메뉴 막대 아이콘을 우클릭하면 모든 출력이 검게 바뀝니다. 가릴 화면을 바꾸거나 가리던 앱의 선택을 해제해도 같은 상태가 됩니다. 설정을 확인한 뒤 ‘다시 표시’를 누르세요.";
+"limits" = "보호 범위";
+"limitsHelp" = "다른 앱에 붙여 넣은 내용과 개별 브라우저 탭, 오디오는 보호 범위에서 제외됩니다. 발표 전에 공유 창을 확인하세요.";
+
+/* Sharing */
+"sharing" = "공유 설정";
+"allSelections" = "선택한 앱과 새로 선택할 앱에 적용";
+"hideOn" = "가릴 화면";
+"both" = "둘 다";
+"screenOnly" = "화면 공유만";
+"hdmiOnly" = "HDMI만";
+"screenShort" = "화면 공유만";
+"bothTarget" = "공유 창 + %@";
+"startBoth" = "양쪽에 표시";
+"bothReady" = "HDMI에 표시 중입니다. 회의 앱에서는 ‘%@’만 공유하세요.";
+"screenSummary" = "공유 창에서만 가립니다. HDMI에서는 보입니다.";
+"hdmiSummary" = "HDMI에서만 가립니다. 공유 창에서는 보입니다.";
+"mixedSummary" = "앱 이름 옆에 지정한 화면에서만 가립니다.";
+"connectExternal" = "HDMI로 출력하려면 확장 화면을 연결하세요.";
+"chooseDisplay" = "외부 화면 선택";
+"selectExternal" = "출력 위치에서 외부 화면을 선택하세요.";
+"scopeBlocked" = "전체 가림 중입니다. 각 출력에 가릴 앱을 지정하거나 출력을 종료하세요.";
+"shareHelp" = "선택한 앱 옆에서 ‘둘 다’, ‘화면 공유만’, ‘HDMI만’을 고릅니다. ‘공유 설정’은 전체 선택에 적용됩니다. HDMI는 확장 화면을 뜻합니다. 동시 출력은 ‘출력 위치’에서 ‘공유 창 + 디스플레이 이름’을 선택하세요.";

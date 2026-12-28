@@ -1,0 +1,126 @@
+/* App menu */
+"openApp" = "%@を開く";
+"hideApp" = "%@を隠す";
+"quitApp" = "%@を終了";
+"hideOthers" = "ほかを隠す";
+"showAll" = "すべてを表示";
+"file" = "ファイル";
+"closeWindow" = "ウインドウを閉じる";
+"edit" = "編集";
+"undo" = "取り消す";
+"cut" = "カット";
+"copy" = "コピー";
+"paste" = "ペースト";
+"selectAll" = "すべてを選択";
+"view" = "表示";
+"fullScreen" = "フルスクリーンにする";
+"window" = "ウインドウ";
+"minimize" = "しまう";
+"zoom" = "拡大／縮小";
+"bringToFront" = "すべてを手前に移動";
+
+/* Menu bar status */
+"statusIdle" = "右クリックで終了メニューを表示";
+"statusPermission" = "画面収録の許可が必要です";
+"statusPreparing" = "共有画面を準備中";
+"statusReady" = "出力中 · 右クリックですべて隠す";
+"statusBlackout" = "出力を暗転中";
+"statusError" = "出力が中断されました";
+
+/* App selection */
+"search" = "アプリを検索";
+"searchThisMac" = "このMacのアプリを検索";
+"searchAll" = "すべてのアプリを検索";
+"clearSearch" = "検索をクリア";
+"loadingApps" = "アプリを読み込み中…";
+"help" = "使い方";
+"appsToHide" = "隠すアプリ";
+"done" = "完了";
+"appList" = "アプリ一覧";
+"running" = "実行中";
+"all" = "すべて";
+"noRunningApps" = "実行中のアプリはありません";
+"noInstalledApps" = "インストール済みのアプリがありません";
+"noResults" = "検索結果なし";
+"chooseApp" = "アプリを選択…";
+"hidden" = "非表示";
+"visible" = "表示";
+
+/* Options */
+"options" = "その他のオプション";
+"addApp" = "アプリを追加…";
+"addToHidden" = "隠すアプリに追加";
+"redaction" = "隠し方";
+"black" = "黒く塗りつぶす";
+"frost" = "背景を暗くぼかす";
+"omit" = "ウインドウを隠す";
+"showCursor" = "ポインタを表示";
+"source" = "共有元のディスプレイ";
+"language" = "言語";
+"system" = "システム設定に従う";
+
+/* Sharing status */
+"mirroring" = "ミラーリングをオフにして画面を拡張してください。";
+"idle" = "アプリを選んでから、隠す画面を指定します。";
+"selectedOne" = "共有ウインドウとHDMIで1個のアプリを隠します。";
+"selectedMany" = "共有ウインドウとHDMIで%@個のアプリを隠します。";
+"permission" = "画面収録を許可して%@を開き直してください。";
+"preparing" = "共有画面を準備しています。";
+"shareOnly" = "会議アプリでは「%@」だけを共有してください。";
+"presenting" = "%@に共有画面を表示しています。";
+"blocked" = "すべての出力を黒くしています。";
+
+/* Actions and output */
+"displaySettings" = "ディスプレイ設定を開く";
+"recordingSettings" = "画面収録の設定を開く";
+"back" = "戻る";
+"checkAccess" = "権限を再確認";
+"hideAll" = "すべて隠す";
+"resume" = "再表示";
+"retry" = "再試行";
+"showWindow" = "共有ウインドウを表示";
+"openWindow" = "共有ウインドウを開く";
+"showExternal" = "外部ディスプレイに表示";
+"destination" = "出力先";
+"shareWindow" = "共有ウインドウ";
+"shareTitle" = "%@ 共有ウインドウ";
+"sharedView" = "共有画面";
+"external" = "外部ディスプレイ";
+"stop" = "出力を停止";
+
+/* Capture errors */
+"checkTarget" = "出力先を確認して再試行してください。";
+"noDisplay" = "共有元の画面の電源または接続を確認してください。";
+"noPublicApps" = "表示できるアプリがありません。別のアプリを開いて再試行してください。";
+"captureFailed" = "画面を取得できません。画面収録の許可を確認してください。";
+"timeout" = "画面を取得できません。再試行してください。";
+"interrupted" = "画面収録が中断したため、出力を黒くしました。";
+
+/* Help */
+"meetings" = "ビデオ会議";
+"meetingHelp" = "隠すアプリを選び、「共有ウインドウを開く」をクリックします。会議アプリでは「%@」だけを共有してください。画面全体を共有すると元の画面が見えます。";
+"projectors" = "HDMIとプロジェクタ";
+"projectorHelp" = "ミラーリングをオフにして画面を拡張します。出力先に外部ディスプレイを選び、「外部ディスプレイに表示」をクリックします。";
+"blackoutHelp" = "「すべて隠す」をクリックするか、メニューバーのアイコンを右クリックすると、すべての出力が黒くなります。隠す画面を変更した場合やアプリの選択を解除した場合も出力が止まります。設定を確認してから「再表示」をクリックしてください。";
+"limits" = "保護の範囲";
+"limitsHelp" = "別のアプリに貼り付けた内容、ブラウザの個別のタブ、音声は保護対象外です。発表前に共有ウインドウを確認してください。";
+
+/* Sharing */
+"sharing" = "共有設定";
+"allSelections" = "選択済みのアプリと今後選ぶアプリに適用";
+"hideOn" = "隠す画面";
+"both" = "両方";
+"screenOnly" = "画面共有のみ";
+"hdmiOnly" = "HDMIのみ";
+"screenShort" = "画面共有のみ";
+"bothTarget" = "共有ウインドウ + %@";
+"startBoth" = "両方に出力";
+"bothReady" = "HDMI出力中です。会議では「%@」だけを共有してください。";
+"screenSummary" = "共有ウインドウでのみ隠します。HDMIには表示されます。";
+"hdmiSummary" = "HDMIでのみ隠します。共有ウインドウには表示されます。";
+"mixedSummary" = "各アプリの横で選んだ画面でのみ隠します。";
+"connectExternal" = "HDMI出力には拡張ディスプレイを接続してください。";
+"chooseDisplay" = "外部ディスプレイを選択";
+"selectExternal" = "出力先で外部ディスプレイを選んでください。";
+"scopeBlocked" = "出力を暗転中です。各出力で隠すアプリを選ぶか、出力を停止してください。";
+"shareHelp" = "各アプリの横で「両方」「画面共有のみ」「HDMIのみ」を選びます。「共有設定」は全選択に適用されます。HDMIは拡張ディスプレイです。同時出力には出力先で「共有ウインドウ + ディスプレイ名」を選びます。";
